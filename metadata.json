@@ -1,0 +1,6 @@
+{
+  "name": "Ufq",
+  "description": "Shaxsiy AI va GitHub Actions superkompyuter ko'prigi — avtonom vazifalar, fayllarni qayta ishlash va o'zini tuzatuvchi bajarish muhiti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
